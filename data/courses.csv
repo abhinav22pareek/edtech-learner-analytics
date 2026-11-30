@@ -1,0 +1,6 @@
+course_id,course_name,track,num_lessons,paid_price_inr
+C101,Python Foundations,Programming,12,0
+C102,DSA Essentials,Programming,15,2999
+C103,SQL for Analytics,Data,10,1999
+C104,Web Development Basics,Development,14,2499
+C105,Interview Readiness,Career,8,1499
